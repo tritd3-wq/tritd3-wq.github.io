@@ -1579,3 +1579,12 @@ body{padding-bottom:0}
 .bvx-ls li{font-size:14.5px;line-height:1.5;color:#44494D}
 .bvx-ls li span{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:6px;font-size:12.5px;font-weight:800;letter-spacing:.03em}
 .bvx-ls-0{background:#000000;color:#fff}.bvx-ls-1{background:#EE0033;color:#fff}.bvx-ls-2{background:#B5B4B4;color:#000000}.bvx-ls-3{background:#F2F2F2;color:#C4002A;border:1px solid #B5B4B4}
+/* Loai bo hoa tiet nen mach dien */
+:root {
+  --mach-vua: none !important;
+  --mach-nhay: none !important;
+/* Loai bo hoa tiet nen mach dien */
+:root {
+  --mach-vua: none !important;
+  --mach-nhay: none !important;
+}
