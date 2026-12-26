@@ -8163,6 +8163,473 @@ CDS.sanPham = [
         }
     },
     {
+        "id": "viettel-home-camera",
+        "anh": "assets/sp/viettel-home-camera-fit.webp",
+        "anhNgang": true,
+        "ten": "Home Camera Viettel – Combo Internet Camera và gói lưu trữ Cloud",
+        "nhom": [
+            "ca-nhan-gia-dinh"
+        ],
+        "gioiThieu": "Home Camera Viettel là camera an ninh của Viettel, lưu dữ liệu trên đám mây tại hệ thống server của Viettel đặt ở Việt Nam. Khách hàng cài đặt, điều khiển, xem và xem lại video trên ứng dụng Viettel Home. Camera được cung cấp theo gói Combo Internet Camera hoặc gói lưu trữ Cloud cho khách đang dùng Internet Viettel.",
+        "baiToan": "Gia đình muốn xem nhà qua điện thoại và không lo mất hình ảnh khi thẻ nhớ hay camera bị mất, bị hỏng.",
+        "tinhNang": [
+            "Lưu trữ dữ liệu trên đám mây; dữ liệu lưu tại hệ thống server của Viettel đặt tại Việt Nam",
+            "Cài đặt, điều khiển camera; xem và xem lại video lưu trữ trên ứng dụng Viettel Home",
+            "AI phân biệt giữa người và vật, giảm cảnh báo giả",
+            "Độ phân giải lên đến 2K 3Mpx; hồng ngoại khoảng 10m (camera ngoài trời lên tới 30m)",
+            "Đàm thoại 2 chiều; tự động xoay 360 độ, bám theo chuyển động",
+            "Camera ngoài trời có cổng LAN, kết nối mạng qua WiFi 2.4 GHz và Ethernet",
+            "Gói lưu trữ Cloud theo số ngày: 1, 3, 7, 15, 30 ngày",
+            "Gói Combo Internet Camera: Internet kèm camera, lưu trữ đám mây 24 giờ gần nhất cho camera đầu tiên"
+        ],
+        "loiIch": [
+            "Tránh phiền toái và rủi ro mất dữ liệu khi mất, hỏng thẻ nhớ, mất camera, cháy nổ",
+            "Quản lý camera cùng các tiện ích nhà thông minh trên một ứng dụng Viettel Home",
+            "Lắp đặt nhanh chóng, chăm sóc và hỗ trợ khách hàng 24/7",
+            "Đăng ký dễ dàng qua tổng đài hoặc hệ thống cửa hàng Viettel trên toàn quốc"
+        ],
+        "doiTuong": [
+            "Khách hàng đăng ký mới Internet Viettel theo gói Combo Internet Camera",
+            "Khách hàng đang dùng Internet Viettel muốn trang bị thêm camera",
+            "Khách hàng đang dùng Camera Viettel cần mua gói lưu trữ Cloud"
+        ],
+        "nguon": "https://viettel.vn/vx/internet-truyenhinh/camera",
+        "ngayKiemTra": "2026-12-20",
+        "doTinCay": "da-doc-nguon",
+        "bt": "camera",
+        "canCu": [
+            "Home Camera Viettel: sử dụng công nghệ lưu trữ dữ liệu trên đám mây với tính an toàn và bảo mật cao, dữ liệu của khách hàng được lưu tại hệ thống server của Viettel đặt tại Việt Nam",
+            "Khách hàng có thể dễ dàng cài đặt & điều khiển camera; xem và xem lại video lưu trữ; quản lý tất cả trên ứng dụng Viettel Home",
+            "Gói cước dành cho KH đang sử dụng Internet Viettel có nhu cầu trang bị thêm Camera hoặc đang sử dụng Camera Viettel có nhu cầu mua gói lưu trữ Cloud.",
+            "Tính năng AI thông minh phân biệt giữa người và vật, giảm cảnh báo giả"
+        ],
+        "nguonPhu": [
+            "https://viettel.vn/vx/internet-truyenhinh/goi-cuoc/NETVT01T_CAM1"
+        ],
+        "bangGia": {
+            "ngayDoc": "2026-12-27",
+            "nguon": "https://viettel.vn/vx/internet-truyenhinh/camera",
+            "ghiChu": [
+                "Combo: khách hàng hòa mạng Internet mới được trang bị camera theo chính sách của Viettel. Các gói có lưu trữ 24 giờ cho camera đầu tiên.",
+                "Cloud: dành cho khách hàng đang sử dụng Internet Viettel cần thêm camera hoặc mua dung lượng lưu trữ.",
+                "Vui lòng liên hệ để kiểm tra khu vực, hạ tầng, phí hòa mạng và VAT đối với các gói chưa ghi rõ."
+            ],
+            "nhom": [
+                {
+                    "ten": "Gói Combo Internet Camera",
+                    "goi": [
+                        {
+                            "ten": "NETCB4_T",
+                            "gia": 205000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "NETVT01T_CAM1",
+                            "gia": 215000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHCB4_T",
+                            "gia": 220000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Xác nhận khi tư vấn"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT1T_CAM1",
+                            "gia": 230000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "NETCB4_H",
+                            "gia": 245000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Nội thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "NETVT01H_CAM1",
+                            "gia": 255000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Nội thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "NETVT2T_CAM1",
+                            "gia": 260000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "500 Mbps – 1 Gbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT2T_CAM1",
+                            "gia": 265000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "500 Mbps – 1 Gbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHCB4_H",
+                            "gia": 265000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Xác nhận khi tư vấn"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT1H_CAM1",
+                            "gia": 275000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Nội thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "NETVT2H_CAM1",
+                            "gia": 285000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "500 Mbps – 1 Gbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Nội thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT2H_CAM1",
+                            "gia": 309000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "500 Mbps – 1 Gbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Nội thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT3T_CAM1",
+                            "gia": 319000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "500 Mbps – 1 Gbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT3H_CAM1",
+                            "gia": 379000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Băng thông",
+                                    "500 Mbps – 1 Gbps"
+                                ],
+                                [
+                                    "Cloud",
+                                    "24 giờ"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Nội thành Hà Nội và TP.HCM"
+                                ],
+                                [
+                                    "Chu kỳ",
+                                    "1/6/13 tháng"
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "Gói lưu trữ Cloud",
+                    "goi": [
+                        {
+                            "ten": "CAMERA CL1",
+                            "gia": 20000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Lưu trữ",
+                                    "1 ngày (24 giờ)"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Toàn quốc"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "CAMERA CL3",
+                            "gia": 30000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Lưu trữ",
+                                    "3 ngày"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Toàn quốc"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "CAMERA CL7",
+                            "gia": 40000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Lưu trữ",
+                                    "7 ngày"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Toàn quốc"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "CAMERA CL15",
+                            "gia": 60000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Lưu trữ",
+                                    "15 ngày"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Toàn quốc"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "CAMERA CL30",
+                            "gia": 90000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Lưu trữ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Khu vực",
+                                    "Toàn quốc"
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
         "id": "mang-5g-viettel",
         "ten": "Mạng di động 5G Viettel",
         "nhom": [
@@ -9070,473 +9537,6 @@ CDS.sanPham = [
         ],
         "anh": "assets/sp/viettel-idc-colocation.webp",
         "anhGoc": "https://viettelidc.com.vn/uploadimage/Root/root/banner-ai5.jpg"
-    },
-    {
-        "id": "viettel-home-camera",
-        "anh": "assets/sp/viettel-home-camera-fit.webp",
-        "anhNgang": true,
-        "ten": "Home Camera Viettel – Combo Internet Camera và gói lưu trữ Cloud",
-        "nhom": [
-            "ca-nhan-gia-dinh"
-        ],
-        "gioiThieu": "Home Camera Viettel là camera an ninh của Viettel, lưu dữ liệu trên đám mây tại hệ thống server của Viettel đặt ở Việt Nam. Khách hàng cài đặt, điều khiển, xem và xem lại video trên ứng dụng Viettel Home. Camera được cung cấp theo gói Combo Internet Camera hoặc gói lưu trữ Cloud cho khách đang dùng Internet Viettel.",
-        "baiToan": "Gia đình muốn xem nhà qua điện thoại và không lo mất hình ảnh khi thẻ nhớ hay camera bị mất, bị hỏng.",
-        "tinhNang": [
-            "Lưu trữ dữ liệu trên đám mây; dữ liệu lưu tại hệ thống server của Viettel đặt tại Việt Nam",
-            "Cài đặt, điều khiển camera; xem và xem lại video lưu trữ trên ứng dụng Viettel Home",
-            "AI phân biệt giữa người và vật, giảm cảnh báo giả",
-            "Độ phân giải lên đến 2K 3Mpx; hồng ngoại khoảng 10m (camera ngoài trời lên tới 30m)",
-            "Đàm thoại 2 chiều; tự động xoay 360 độ, bám theo chuyển động",
-            "Camera ngoài trời có cổng LAN, kết nối mạng qua WiFi 2.4 GHz và Ethernet",
-            "Gói lưu trữ Cloud theo số ngày: 1, 3, 7, 15, 30 ngày",
-            "Gói Combo Internet Camera: Internet kèm camera, lưu trữ đám mây 24 giờ gần nhất cho camera đầu tiên"
-        ],
-        "loiIch": [
-            "Tránh phiền toái và rủi ro mất dữ liệu khi mất, hỏng thẻ nhớ, mất camera, cháy nổ",
-            "Quản lý camera cùng các tiện ích nhà thông minh trên một ứng dụng Viettel Home",
-            "Lắp đặt nhanh chóng, chăm sóc và hỗ trợ khách hàng 24/7",
-            "Đăng ký dễ dàng qua tổng đài hoặc hệ thống cửa hàng Viettel trên toàn quốc"
-        ],
-        "doiTuong": [
-            "Khách hàng đăng ký mới Internet Viettel theo gói Combo Internet Camera",
-            "Khách hàng đang dùng Internet Viettel muốn trang bị thêm camera",
-            "Khách hàng đang dùng Camera Viettel cần mua gói lưu trữ Cloud"
-        ],
-        "nguon": "https://viettel.vn/vx/internet-truyenhinh/camera",
-        "ngayKiemTra": "2026-12-20",
-        "doTinCay": "da-doc-nguon",
-        "bt": "camera",
-        "canCu": [
-            "Home Camera Viettel: sử dụng công nghệ lưu trữ dữ liệu trên đám mây với tính an toàn và bảo mật cao, dữ liệu của khách hàng được lưu tại hệ thống server của Viettel đặt tại Việt Nam",
-            "Khách hàng có thể dễ dàng cài đặt & điều khiển camera; xem và xem lại video lưu trữ; quản lý tất cả trên ứng dụng Viettel Home",
-            "Gói cước dành cho KH đang sử dụng Internet Viettel có nhu cầu trang bị thêm Camera hoặc đang sử dụng Camera Viettel có nhu cầu mua gói lưu trữ Cloud.",
-            "Tính năng AI thông minh phân biệt giữa người và vật, giảm cảnh báo giả"
-        ],
-        "nguonPhu": [
-            "https://viettel.vn/vx/internet-truyenhinh/goi-cuoc/NETVT01T_CAM1"
-        ],
-        "bangGia": {
-            "ngayDoc": "2026-12-27",
-            "nguon": "https://viettel.vn/vx/internet-truyenhinh/camera",
-            "ghiChu": [
-                "Combo: khách hàng hòa mạng Internet mới được trang bị camera theo chính sách của Viettel. Các gói có lưu trữ 24 giờ cho camera đầu tiên.",
-                "Cloud: dành cho khách hàng đang sử dụng Internet Viettel cần thêm camera hoặc mua dung lượng lưu trữ.",
-                "Vui lòng liên hệ để kiểm tra khu vực, hạ tầng, phí hòa mạng và VAT đối với các gói chưa ghi rõ."
-            ],
-            "nhom": [
-                {
-                    "ten": "Gói Combo Internet Camera",
-                    "goi": [
-                        {
-                            "ten": "NETCB4_T",
-                            "gia": 205000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ],
-                                [
-                                    "Thuế VAT",
-                                    "Đã gồm"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "NETVT01T_CAM1",
-                            "gia": 215000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHCB4_T",
-                            "gia": 220000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Xác nhận khi tư vấn"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHVT1T_CAM1",
-                            "gia": 230000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "NETCB4_H",
-                            "gia": 245000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Nội thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ],
-                                [
-                                    "Thuế VAT",
-                                    "Đã gồm"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "NETVT01H_CAM1",
-                            "gia": 255000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Nội thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "NETVT2T_CAM1",
-                            "gia": 260000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "500 Mbps – 1 Gbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHVT2T_CAM1",
-                            "gia": 265000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "500 Mbps – 1 Gbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHCB4_H",
-                            "gia": 265000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Xác nhận khi tư vấn"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHVT1H_CAM1",
-                            "gia": 275000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "300 Mbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Nội thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "NETVT2H_CAM1",
-                            "gia": 285000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "500 Mbps – 1 Gbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Nội thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHVT2H_CAM1",
-                            "gia": 309000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "500 Mbps – 1 Gbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Nội thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHVT3T_CAM1",
-                            "gia": 319000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "500 Mbps – 1 Gbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "32 tỉnh, ngoại thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "MESHVT3H_CAM1",
-                            "gia": 379000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Băng thông",
-                                    "500 Mbps – 1 Gbps"
-                                ],
-                                [
-                                    "Cloud",
-                                    "24 giờ"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Nội thành Hà Nội và TP.HCM"
-                                ],
-                                [
-                                    "Chu kỳ",
-                                    "1/6/13 tháng"
-                                ]
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "ten": "Gói lưu trữ Cloud",
-                    "goi": [
-                        {
-                            "ten": "CAMERA CL1",
-                            "gia": 20000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Lưu trữ",
-                                    "1 ngày (24 giờ)"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Toàn quốc"
-                                ],
-                                [
-                                    "Thuế VAT",
-                                    "Đã gồm"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "CAMERA CL3",
-                            "gia": 30000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Lưu trữ",
-                                    "3 ngày"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Toàn quốc"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "CAMERA CL7",
-                            "gia": 40000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Lưu trữ",
-                                    "7 ngày"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Toàn quốc"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "CAMERA CL15",
-                            "gia": 60000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Lưu trữ",
-                                    "15 ngày"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Toàn quốc"
-                                ]
-                            ]
-                        },
-                        {
-                            "ten": "CAMERA CL30",
-                            "gia": 90000,
-                            "nhanGia": "Cước/tháng",
-                            "dong": [
-                                [
-                                    "Lưu trữ",
-                                    "30 ngày"
-                                ],
-                                [
-                                    "Khu vực",
-                                    "Toàn quốc"
-                                ]
-                            ]
-                        }
-                    ]
-                }
-            ]
-        }
     },
     {
         "id": "soc247",
