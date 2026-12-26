@@ -8025,7 +8025,7 @@ CDS.sanPham = [
         "loiIch": [
             "Phù hợp học tập, làm việc trực tuyến, livestream, giải trí chất lượng cao, Smart Home và các ứng dụng công nghệ mới",
             "Lắp đặt nhanh chóng, hỗ trợ kỹ thuật và chăm sóc khách hàng 24/7",
-            "Đăng ký dễ dàng qua tổng đài hoặc hệ thống cửa hàng Viettel trên toàn quốc"
+            "Đăng ký dễ dàng, nhân viên tư vấn tận tâm. Hotline 0966 496 496"
         ],
         "doiTuong": [
             "Khách hàng tại khu vực sẵn sàng hạ tầng cáp quang trên toàn quốc",
