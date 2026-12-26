@@ -8634,6 +8634,8 @@ CDS.sanPham = [
     {
         "id": "mang-5g-viettel",
         "ten": "Mạng di động 5G Viettel",
+        "anh": "assets/sp/mang-5g-viettel-fit.webp",
+        "anhNgang": true,
         "nhom": [
             "ha-tang",
             "ca-nhan-gia-dinh"
