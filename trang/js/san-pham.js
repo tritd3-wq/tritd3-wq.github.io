@@ -8018,7 +8018,7 @@ CDS.sanPham = [
         "baiToan": "Gia đình, nơi làm việc có nhiều thiết bị, cần tải lên và tải xuống nhiều (làm việc trực tuyến, livestream) nên cần đường truyền tốc độ cao, ổn định.",
         "tinhNang": [
             "Băng thông Internet tốc độ cao tốc độ từ 300Mbps",
-            "Trang bị 01 Modem WiFi 7 hỗ trợ tốc độ cao, kết nối ổn định",
+            "Trang bị 01 Modem WiFi 6 hỗ trợ tốc độ cao, kết nối ổn định",
             "Hỗ trợ kết nối đồng thời khoảng 15–20 thiết bị",
             "Đóng cước theo chu kỳ 1 tháng, 6 tháng hoặc 13 tháng"
         ],
