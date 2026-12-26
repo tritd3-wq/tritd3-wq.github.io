@@ -8048,7 +8048,119 @@ CDS.sanPham = [
         ],
         "nguonPhu": [
             "https://viettel.vn/vx/internet-truyenhinh/toan-trinh"
-        ]
+        ],
+        "bangGia": {
+            "ngayDoc": "2026-11-30",
+            "nguon": "https://viettel.vn/vx/internet-truyenhinh/toan-trinh/",
+            "ghiChu": [
+                "Giá tham khảo cho Đồng Nai theo bảng giá PDF Viettel Đồng Nai cập nhật ngày 30/11/2026. Tất cả giá cước đã bao gồm VAT.",
+                "Phí hòa mạng: 300.000đ. Chu kỳ cước: 1, 6 hoặc 13 tháng.",
+                "Thiết bị cấp cho khách hàng lắp mới; tốc độ thực tế phụ thuộc thiết bị, kết nối và hạ tầng.",
+                "Gói cước, ưu đãi và phí áp dụng được xác nhận theo địa chỉ lắp đặt tại thời điểm tư vấn."
+            ],
+            "nhom": [
+                {
+                    "ten": "Internet WiFi 6 & Mesh WiFi",
+                    "goi": [
+                        {
+                            "ten": "NETVT01_T",
+                            "gia": 195000,
+                            "nhanGia": "Cước/tháng (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Tốc độ",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Thiết bị",
+                                    "01 modem WiFi 6"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT1_T",
+                            "gia": 210000,
+                            "nhanGia": "Cước/tháng (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Tốc độ",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Thiết bị",
+                                    "01 modem WiFi 6 + 01 Mesh WiFi"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "NETVT2_T",
+                            "gia": 240000,
+                            "nhanGia": "Cước/tháng (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Tốc độ",
+                                    "500 Mbps - 1 Gbps"
+                                ],
+                                [
+                                    "Thiết bị",
+                                    "01 modem WiFi 6"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT2_T",
+                            "gia": 245000,
+                            "nhanGia": "Cước/tháng (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Tốc độ",
+                                    "500 Mbps - 1 Gbps"
+                                ],
+                                [
+                                    "Thiết bị",
+                                    "01 modem WiFi 6 + 02 Mesh WiFi"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHVT3_T",
+                            "gia": 299000,
+                            "nhanGia": "Cước/tháng (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Tốc độ",
+                                    "500 Mbps - 1 Gbps"
+                                ],
+                                [
+                                    "Thiết bị",
+                                    "01 modem WiFi 6 + 03 Mesh WiFi"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "mang-5g-viettel",
