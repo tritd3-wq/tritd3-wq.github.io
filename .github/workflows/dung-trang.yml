@@ -25,11 +25,15 @@ jobs:
       - name: Ghép hồ sơ AM vào bộ trang
         id: ghep
         run: node cong-cu/ghep-ho-so.mjs
-      - name: Đóng dấu tên miền lên ảnh bài viết
-        if: steps.ghep.outputs.co == '1'
-        run: |
-          python3 -m pip install --quiet pillow
-          python3 -I cong-cu/dong-dau.py _site "${{ steps.ghep.outputs.host }}" assets/bai-viet
+      -    - name: Thiết lập Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Đóng dấu tên miền lên ảnh bài viết
+      if: steps.ghep.outputs.co == '1'
+      run: |
+        python -m pip install --quiet pillow
+        python cong-cu/dong-dau.py _site "${{ steps.ghep.outputs.host }}" assets/bai-viet
       - uses: actions/configure-pages@v5
         if: steps.ghep.outputs.co == '1'
       - uses: actions/upload-pages-artifact@v3
