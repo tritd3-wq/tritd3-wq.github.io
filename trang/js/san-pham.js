@@ -8676,7 +8676,1718 @@ CDS.sanPham = [
         "nguonPhu": [
             "https://viettel.vn/vx/5g/cau-chuyen-5g",
             "https://viettel.vn/vx/fwa5g"
-        ]
+        ],
+        "bangGia": {
+            "ngayDoc": "2026-11-24",
+            "nguon": "https://viettel.vn/vx/di-dong/goi-data-1",
+            "ghiChu": [
+                "Bảng giá tham khảo theo hai bảng giá PDF Viettel Đồng Nai cập nhật ngày 24/11/2026 (gói cước 4G/5G, 5G và gói cước kèm SIM; nguồn viettel.vn/vx/di-dong/goi-data-1 và viettel.vn/vx/di-dong/).",
+                "Giá thể hiện cước gói theo chu kỳ, chưa xác nhận tình trạng VAT; phí SIM/hòa mạng và giá số (nếu có) được xác nhận riêng. Data theo ngày được cấp từng ngày. Quyền lợi áp dụng theo từng thuê bao và chính sách Viettel.",
+                "Gói SIM trả sau: ưu đãi 12 tháng; cam kết sử dụng 12 tháng kể từ ngày hòa mạng và cước tối thiểu 100.000đ/tháng trong 12 tháng từ tháng liền kề tháng hòa mạng. Cước ngoài ưu đãi theo quy định.",
+                "Roaming chỉ áp dụng cho gói có ghi ưu đãi, tại Brunei, Lào, Campuchia, Thái Lan, Timor-Leste, Malaysia, Indonesia, Philippines, Singapore, Ma Cao, Đài Loan, Nhật Bản, Hàn Quốc, Trung Quốc, Hồng Kông, Úc và Mỹ.",
+                "Hotline tư vấn: 0966 496 496."
+            ],
+            "nhom": [
+                {
+                    "ten": "4G/5G – Gói ngắn ngày và 30 ngày",
+                    "goi": [
+                        {
+                            "ten": "MI7D",
+                            "gia": 7000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "Đến 24h ngày kích hoạt"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "700MB"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Hết 700MB, tính truy cập theo gói Mobile Internet đang sử dụng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "SD90",
+                            "gia": 90000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "45GB trong 30 ngày; trả sau 90.000đ/tháng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "ST120K",
+                            "gia": 120000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí LifeBOX VIP1; TV360. Hết data tốc độ cao: ngừng truy cập."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "SD150",
+                            "gia": 150000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "4GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "120GB trong 30 ngày tại Việt Nam; tặng 1GB roaming tại các thị trường áp dụng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "ST150K",
+                            "gia": 150000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "90GB trong 30 ngày; xem truyền hình trên TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5G280B",
+                            "gia": 280000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "10GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 200 phút ngoại mạng. TV360 phiên bản đặc biệt; MCA. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "30N",
+                            "gia": 300000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng; 150 phút ngoại mạng. Miễn phí SMS nội mạng; xem truyền hình và phim trên TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5G330B",
+                            "gia": 330000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "12GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 300 phút ngoại mạng. TV360 phiên bản đặc biệt; MCA. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5G380B",
+                            "gia": 380000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "15GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 300 phút ngoại mạng. TV360 phiên bản đặc biệt; MCA. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "4G/5G – Gói dài ngày",
+                    "goi": [
+                        {
+                            "ten": "6M10_100M",
+                            "gia": 60000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "100MB/30 ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Mỗi 30 ngày có thêm 10 SMS nội mạng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6SD90",
+                            "gia": 540000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "270GB/180 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3T5G230B",
+                            "gia": 690000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 3GB (1GB/30 ngày). Mỗi 30 ngày có 150 phút ngoại mạng; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3T5G280B",
+                            "gia": 840000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "10GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 3GB (1GB/30 ngày). Mỗi 30 ngày có 200 phút ngoại mạng; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6SD150",
+                            "gia": 900000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "4GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Data dùng tại Việt Nam; roaming 6GB (1GB/30 ngày)."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G150",
+                            "gia": 900000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming 6GB (1GB/30 ngày); xem thể thao và phim trên TV360; MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3T5G330B",
+                            "gia": 990000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "12GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 3GB (1GB/30 ngày). Mỗi 30 ngày có 300 phút ngoại mạng; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12SD90",
+                            "gia": 1080000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "540GB/360 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3T5G380B",
+                            "gia": 1140000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "15GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 3GB (1GB/30 ngày). Mỗi 30 ngày có 300 phút ngoại mạng; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G230B",
+                            "gia": 1380000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 6GB (1GB/30 ngày). 900 phút ngoại mạng/180 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G280B",
+                            "gia": 1680000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "10GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 6GB (1GB/30 ngày). 1.200 phút ngoại mạng/180 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G150",
+                            "gia": 1800000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming 12GB (1GB/30 ngày); TV360 và MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12SD150",
+                            "gia": 1800000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "4GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Data dùng tại Việt Nam; roaming 12GB (1GB/30 ngày)."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G330B",
+                            "gia": 1980000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "12GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 6GB (1GB/30 ngày). 1.800 phút ngoại mạng/180 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G380B",
+                            "gia": 2280000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "15GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 6GB (1GB/30 ngày). 1.800 phút ngoại mạng/180 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G230B",
+                            "gia": 2760000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 12GB (1GB/30 ngày). 1.800 phút ngoại mạng/360 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G280B",
+                            "gia": 3360000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "10GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 12GB (1GB/30 ngày). 2.400 phút ngoại mạng/360 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G330B",
+                            "gia": 3960000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "12GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 12GB (1GB/30 ngày). 3.600 phút ngoại mạng/360 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G380B",
+                            "gia": 4560000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "15GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 12GB (1GB/30 ngày). 3.600 phút ngoại mạng/360 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360, MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G480B",
+                            "gia": 5760000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "20GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Roaming: 12GB (1GB/30 ngày). 3.600 phút ngoại mạng/360 ngày; miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút/30 ngày. TV360."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "5G – Gói tháng",
+                    "goi": [
+                        {
+                            "ten": "SD100",
+                            "gia": 100000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "60GB/30 ngày. Trả sau 100.000đ/tháng; tính 50% phí nếu kích hoạt từ ngày 21."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "SD120",
+                            "gia": 120000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "90GB/30 ngày; xem thể thao và kho phim trên TV360. Trả sau 120.000đ/tháng; từ ngày 21 tính 50% phí."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "YT150",
+                            "gia": 150000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "4GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Tặng 1 tài khoản YouTube Premium và dịch vụ TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "C150S",
+                            "gia": 150000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Tặng 1 tài khoản CapCut Standard."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5G160",
+                            "gia": 160000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "180GB/30 ngày; xem thể thao và phim trên TV360; thông báo cuộc gọi nhỡ MCA."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "YT200",
+                            "gia": 200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "4GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Thêm 20GB/hướng: TikTok, YouTube, Meta (Facebook, Threads, Instagram, tin Messenger). Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 50 phút ngoại mạng. 1 tài khoản YouTube Premium; TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5GMAX200",
+                            "gia": 200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Đặc quyền ưu tiên kết nối siêu tốc độ; TV360; MCA. Trả sau 200.000đ/tháng; từ ngày 21 tính 50% phí."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5G480B",
+                            "gia": 480000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "20GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 300 phút ngoại mạng. TV360 phiên bản đặc biệt; MYBOX theo danh sách gói; roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "5G – Gói dài ngày",
+                    "goi": [
+                        {
+                            "ten": "3SD100",
+                            "gia": 300000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "180GB/90 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3T5G160",
+                            "gia": 480000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "540GB/90 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6SD100",
+                            "gia": 600000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "360GB/180 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G160",
+                            "gia": 960000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "1.080GB/180 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12SD100",
+                            "gia": 1200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "720GB/360 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12C150S",
+                            "gia": 1350000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Tặng 1 tài khoản CapCut Standard."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12SD120",
+                            "gia": 1440000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "1.080GB/360 ngày; TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12C230P",
+                            "gia": 1800000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Tặng 1 tài khoản CapCut Pro."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G160",
+                            "gia": 1920000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "2.160GB/360 ngày."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "SIM trả trước – 30 ngày",
+                    "goi": [
+                        {
+                            "ten": "SD100",
+                            "gia": 100000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 60GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Data tốc độ cao dùng mỗi ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH100",
+                            "gia": 100000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1GB/ngày • 30GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí data TikTok, YouTube, Facebook, nhắn tin Messenger và TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "5G130B",
+                            "gia": 130000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 60GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 50 phút ngoại mạng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH130",
+                            "gia": 130000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày • 45GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 30 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 20GB/hướng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH160",
+                            "gia": 160000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày • 90GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 100 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 30GB/hướng. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "V180B",
+                            "gia": 180000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày • 180GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu các cuộc gọi nội mạng; 100 phút ngoại mạng/30 ngày; TV360 Basic."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "V200B",
+                            "gia": 200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "30 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày • 240GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu các cuộc gọi nội mạng; 100 phút ngoại mạng/30 ngày; TV360 Basic."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "SIM trả trước – 90 ngày",
+                    "goi": [
+                        {
+                            "ten": "3SD100",
+                            "gia": 300000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 180GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Data tốc độ cao dùng mỗi ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3MXH100",
+                            "gia": 300000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1GB/ngày • 90GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí data TikTok, YouTube, Facebook, nhắn tin Messenger và TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3T5G130B",
+                            "gia": 390000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 180GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 50 phút ngoại mạng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3MXH130",
+                            "gia": 390000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày • 135GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 30 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 20GB/hướng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "3MXH160",
+                            "gia": 480000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "90 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày • 270GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 100 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 30GB/hướng. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "SIM trả trước – 180 ngày",
+                    "goi": [
+                        {
+                            "ten": "6SD100",
+                            "gia": 600000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 360GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Data tốc độ cao dùng mỗi ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6MXH100",
+                            "gia": 600000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1GB/ngày • 180GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí data TikTok, YouTube, Facebook, nhắn tin Messenger và TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6T5G130B",
+                            "gia": 780000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 360GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 50 phút ngoại mạng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6MXH130",
+                            "gia": 780000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày • 270GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 30 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 20GB/hướng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6MXH160",
+                            "gia": 960000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày • 540GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 100 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 30GB/hướng. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6V180B",
+                            "gia": 1080000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày • 1.080GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu các cuộc gọi nội mạng; 100 phút ngoại mạng/30 ngày; TV360 Basic."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "6V200B",
+                            "gia": 1200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "180 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày • 1.440GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu các cuộc gọi nội mạng; 100 phút ngoại mạng/30 ngày; TV360 Basic."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "SIM trả trước – 360 ngày",
+                    "goi": [
+                        {
+                            "ten": "12SD100",
+                            "gia": 1200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 720GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Data tốc độ cao dùng mỗi ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12MXH100",
+                            "gia": 1200000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1GB/ngày • 360GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí data TikTok, YouTube, Facebook, nhắn tin Messenger và TV360."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12T5G130B",
+                            "gia": 1560000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "2GB/ngày • 720GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 50 phút ngoại mạng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12MXH130",
+                            "gia": 1560000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày • 540GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 500 phút; 30 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 20GB/hướng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12MXH160",
+                            "gia": 1920000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "3GB/ngày • 1.080GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng, tối đa 1.000 phút; 100 phút ngoại mạng. TikTok, YouTube, Meta: tối đa 30GB/hướng. Roaming 1GB/30 ngày."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12V180B",
+                            "gia": 2160000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày • 2.160GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu các cuộc gọi nội mạng; 100 phút ngoại mạng/30 ngày; TV360 Basic."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "12V200B",
+                            "gia": 2400000,
+                            "nhanGia": "Cước/chu kỳ",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "360 ngày"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày • 2.880GB/chu kỳ"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu các cuộc gọi nội mạng; 100 phút ngoại mạng/30 ngày; TV360 Basic."
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "SIM trả sau – Cước tháng",
+                    "goi": [
+                        {
+                            "ten": "V120K",
+                            "gia": 120000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng; 50 phút ngoại mạng. "
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH120",
+                            "gia": 120000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng; 30 phút ngoại mạng. 30 SMS trong nước/tháng. TV360 Basic. Data Facebook, TikTok, YouTube và nhắn tin Messenger: tối đa 50GB/hướng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH150",
+                            "gia": 150000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "1,5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng; 50 phút ngoại mạng. 50 SMS trong nước/tháng. TV360 Basic. Data Facebook, TikTok, YouTube và nhắn tin Messenger: tối đa 50GB/hướng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "V160S",
+                            "gia": 160000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "6GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng; 100 phút ngoại mạng. 60 SMS nội mạng/tháng. TV360 Basic."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "V180S",
+                            "gia": 180000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng; 100 phút ngoại mạng. TV360 Basic."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH200",
+                            "gia": 200000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "4GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng; 50 phút ngoại mạng. 100 SMS trong nước/tháng. TV360 Basic. Data Facebook, TikTok, YouTube và nhắn tin Messenger: tối đa 50GB/hướng. Spotify: tối đa 30GB."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N200",
+                            "gia": 200000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "8GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 20 phút đầu/cuộc nội mạng; 150 phút ngoại mạng. 100 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube: tối đa 50GB. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MXH250",
+                            "gia": 250000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "5GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 10 phút đầu/cuộc nội mạng; 50 phút ngoại mạng. 150 SMS trong nước/tháng. TV360 Basic. Data Facebook, TikTok, YouTube và nhắn tin Messenger: tối đa 50GB/hướng. Spotify: tối đa 30GB."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N250",
+                            "gia": 250000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "10GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 30 phút đầu/cuộc nội mạng; 150 phút ngoại mạng. 150 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube: tối đa 50GB. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N300",
+                            "gia": 300000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "12GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 60 phút đầu/cuộc nội mạng; 200 phút ngoại mạng. 200 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube, Facebook, TikTok: tối đa 50GB/hướng. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N350",
+                            "gia": 350000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "15GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 60 phút đầu/cuộc nội mạng; 300 phút ngoại mạng. 200 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube, Facebook, TikTok: tối đa 50GB/hướng. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N400",
+                            "gia": 400000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "17GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 60 phút đầu/cuộc nội mạng; 300 phút ngoại mạng. 200 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube, Facebook, TikTok: tối đa 50GB/hướng. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N500",
+                            "gia": 500000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "20GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 60 phút đầu/cuộc nội mạng; 300 phút ngoại mạng. 250 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube, Facebook, TikTok: tối đa 50GB/hướng. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N1000",
+                            "gia": 1000000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "30GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 60 phút đầu/cuộc nội mạng; 300 phút ngoại mạng. 250 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube, Facebook, TikTok: tối đa 50GB/hướng. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++. Ưu tiên hội viên Vàng khi đóng trước cước 12 tháng."
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "N2000",
+                            "gia": 2000000,
+                            "nhanGia": "Cước/tháng",
+                            "dong": [
+                                [
+                                    "Chu kỳ",
+                                    "1 tháng (cam kết 12 tháng)"
+                                ],
+                                [
+                                    "Dung lượng",
+                                    "50GB/ngày"
+                                ],
+                                [
+                                    "Ưu đãi",
+                                    "Miễn phí 60 phút đầu/cuộc nội mạng; 400 phút ngoại mạng. 250 SMS trong nước/tháng. MCA, TV360 Basic. Data Spotify: tối đa 30GB; YouTube, Facebook, TikTok: tối đa 50GB/hướng. Voucher dịch vụ sân bay; tổng đài CSKH 24/7 riêng biệt; nhân đôi điểm Viettel++. Ưu tiên hội viên Kim Cương khi đóng trước cước 12 tháng."
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": "5g-pmn",
