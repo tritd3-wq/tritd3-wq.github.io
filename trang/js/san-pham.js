@@ -8028,7 +8028,7 @@ CDS.sanPham = [
             "Đăng ký dễ dàng qua tổng đài hoặc hệ thống cửa hàng Viettel trên toàn quốc"
         ],
         "doiTuong": [
-            "Khách hàng tại khu vực sẵn sàng hạ tầng XGSPON trên toàn quốc",
+            "Khách hàng tại khu vực sẵn sàng hạ tầng cáp quang trên toàn quốc",
             "Người có nhu cầu Internet tốc độ cao cho học tập, làm việc trực tuyến, livestream, Smart Home"
         ],
         "nguon": "https://viettel.vn/vx/internet-truyenhinh/goi-cuoc/GIGA1",
