@@ -7510,7 +7510,7 @@ CDS.sanPham = [
             "Dịch vụ FTTH của Viettel có thể nâng cấp băng thông dễ dàng mà không cần kéo cáp mới.",
             "shop.viettel.vn/internet-doanh-nghiep: \"Các gói cước FTTH cho doanh nghiệp của Viettel cung cấp có tốc độ từ 200Mbps – 1000Mbps\"; \"Modem 2 băng tần 2.4 và 5Ghz, 1 cổng WAN và 4 LAN Gigabit..., hỗ trợ 16 SSID, 100 thiết bị kết nối đồng thời\"; \"Tặng kèm 1 IP WAN tĩnh và tới 8 IP LAN (IPv4)\" (đọc ngày 16/12/2026)."
         ],
-        "luuY": "Trang nằm trong mục giải pháp của Viettel Solutions nhưng không ghi \"cho doanh nghiệp\" và không nêu nhóm khách hàng nào; phần đối tượng của bản ghi mới chỉ suy ra từ công dụng trang nêu. Trang shop.viettel.vn/internet-doanh-nghiep còn ghi \"giá tốt nhất thị trường\", \"xử lý sự cố trong vòng 3h\", \"cam kết băng thông tối thiểu\": chưa đưa lên, chờ anh quyết. Bảng giá lấy nguyên từ shop.viettel.vn/internet-doanh-nghiep ngày 16/12/2026, đối chiếu lại toàn bộ ngày 17/12/2026 (anh đồng ý đưa giá ngày 16/12/2026).",
+        "luuY": "Trang nằm trong mục giải pháp của Viettel Solutions nhưng không ghi \"cho doanh nghiệp\" và không nêu nhóm khách hàng nào; phần đối tượng của bản ghi mới chỉ suy ra từ công dụng trang nêu. Trang shop.viettel.vn/internet-doanh-nghiep còn ghi \"giá tốt nhất thị trường\", \"xử lý sự cố trong vòng 3h\", \"cam kết băng thông tối thiểu\": chưa đưa lên, chờ anh quyết. Bảng giá 20 gói được đối chiếu với bảng giá Internet Doanh nghiệp trên www.triviettel.pro.vn ngày 27/12/2026; giá áp dụng theo báo giá xác nhận.",
         "anh": "assets/sp/ftth-doanh-nghiep.webp",
         "anhGoc": "https://solutions.viettel.vn/storage/giai-phap/46prd-800x600.png",
         "nguonPhu": [
@@ -7526,12 +7526,485 @@ CDS.sanPham = [
             "ngang": true
         },
         "bangGia": {
-            "ngayDoc": "2026-12-17",
-            "nguon": "https://shop.viettel.vn/internet-doanh-nghiep",
+            "ngayDoc": "2026-12-27",
+            "nguon": "https://www.triviettel.pro.vn/",
             "ghiChu": [
-                "Trang Viettel ghi: các gói FTTH cho doanh nghiệp có tốc độ từ 200Mbps – 1000Mbps, mức giá từ 350.000đ. Trang không có bảng giá từng gói; giá theo tốc độ và thời gian đóng cước, tôi gửi báo giá khi anh chị cho biết nhu cầu."
+                "Bảng giá Internet Doanh nghiệp – tham khảo từ website tư vấn Viettel Đồng Nai. Tất cả giá cước đã bao gồm VAT.",
+                "Phí hòa mạng: 300.000đ.",
+                "Đóng cước trước 12 tháng được tặng thêm 1 tháng sử dụng (theo thông tin trên bảng giá nguồn)."
             ],
-            "nhom": []
+            "nhom": [
+                {
+                    "ten": "IP động",
+                    "goi": [
+                        {
+                            "ten": "PRO1",
+                            "gia": 350000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "400 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "2 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "0"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "PRO 300",
+                            "gia": 350000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "1 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "0"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHPRO1",
+                            "gia": 400000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "400 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "2 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "1"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHPRO 300",
+                            "gia": 450000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "1 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "1 AP công nghệ WiFi 6"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "PRO2",
+                            "gia": 500000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "500 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "5 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "0"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "PRO 600",
+                            "gia": 500000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "600 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "2 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "0"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHPRO2",
+                            "gia": 600000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "500 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "5 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "2"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHPRO 600",
+                            "gia": 650000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "600 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "2 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "2 AP công nghệ WiFi 6"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "PRO 1000",
+                            "gia": 700000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "1000 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "10 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "0"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "MESHPRO 1000",
+                            "gia": 880000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "1000 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "10 Mbps"
+                                ],
+                                [
+                                    "Số lượng Mesh Wi-Fi",
+                                    "2 AP công nghệ WiFi 6"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ten": "IP tĩnh",
+                    "goi": [
+                        {
+                            "ten": "VIP200",
+                            "gia": 800000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "200 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "5 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP Tĩnh"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F200N",
+                            "gia": 1100000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "300 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "4 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN Tĩnh"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "VIP500",
+                            "gia": 1900000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "500 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "10 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP Tĩnh"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F200 PLUS",
+                            "gia": 4400000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "400 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "12 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN Tĩnh"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "VIP600",
+                            "gia": 6600000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "600 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "30 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "IP Tĩnh + Block 4 IP"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F300 BASIC",
+                            "gia": 7700000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "500 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "22 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN tĩnh + 1 Block IP/30"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F300 PLUS",
+                            "gia": 9900000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "500 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "30 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN tĩnh + 2 Block IP/30"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F500 BASIC",
+                            "gia": 13200000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "600 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "40 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN tĩnh + 2 Block IP/30"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F500 PLUS",
+                            "gia": 17600000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "600 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "50 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN tĩnh + 2 Block IP/30"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        },
+                        {
+                            "ten": "F600 PLUS",
+                            "gia": 20000000,
+                            "nhanGia": "Giá cước (đã gồm VAT)",
+                            "dong": [
+                                [
+                                    "Trong nước tối đa",
+                                    "600 Mbps"
+                                ],
+                                [
+                                    "Quốc tế tối thiểu",
+                                    "60 Mbps"
+                                ],
+                                [
+                                    "Loại IP",
+                                    "1 IP WAN tĩnh + 2 Block IP/30"
+                                ],
+                                [
+                                    "Thuế VAT",
+                                    "Đã gồm"
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ]
         }
     },
     {
