@@ -1594,3 +1594,11 @@ body{padding-bottom:0}
     background-image: none !important;
     animation: none !important;
 }
+/* Tat nen mach dien tren banner va footer */
+.trang-dau,
+.chan,
+footer {
+    --mach-vua: none;
+    --mach: none;
+    --mach-nhay: none;
+}
