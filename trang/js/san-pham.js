@@ -8166,7 +8166,7 @@ CDS.sanPham = [
     },
     {
         "id": "viettel-home-camera",
-        "anh": "assets/sp/viettel-home-camera-fit.webp",
+        "anh": "assets/sp/viettel-home-camera-4x3.webp",
         "anhNgang": true,
         "ten": "Home Camera Viettel – Combo Internet Camera và gói lưu trữ Cloud",
         "nhom": [
