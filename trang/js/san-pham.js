@@ -8009,12 +8009,12 @@ CDS.sanPham = [
     },
     {
         "id": "internet-xgspon-wifi7",
-        "ten": "Internet Viettel gói GIGA1 – hạ tầng XGSPON, Modem WiFi 7",
+        "ten": "Internet cáp quang FTTH cho hộ gia đình",
         "nhom": [
             "ha-tang",
             "ca-nhan-gia-dinh"
         ],
-        "gioiThieu": "GIGA1 là gói Internet cáp quang của Viettel trên hạ tầng công nghệ XGSPON thế hệ mới, băng thông đối xứng 1 Gbps, trang bị 01 Modem WiFi 7. Gói áp dụng cho khách hàng tại khu vực đã sẵn sàng hạ tầng XGSPON trên toàn quốc.",
+        "gioiThieu": "Tốc độ truy cập internet cao và ổn định. Sở hữu hơn 365.000 km cáp quang và nhiều đường truyền cáp quang kết nối quốc tế trên biển và đất liền, đảm bảo tốt nhất dịch vụ cho Khách hàng. Áp dụng các công nghệ tiên tiến nhất nhằm mang lại trải nghiệm tối đa cho Khách hàng trong quá trình sử dụng dịch vụ (mesh wifi, xGSPON, Camera AI...)",
         "baiToan": "Gia đình, nơi làm việc có nhiều thiết bị, cần tải lên và tải xuống nhiều (làm việc trực tuyến, livestream) nên cần đường truyền tốc độ cao, ổn định.",
         "tinhNang": [
             "Băng thông Internet đối xứng 1 Gbps trên hạ tầng công nghệ XGSPON",
