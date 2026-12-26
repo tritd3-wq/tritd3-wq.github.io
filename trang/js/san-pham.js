@@ -8009,7 +8009,7 @@ CDS.sanPham = [
     },
     {
         "id": "internet-xgspon-wifi7",
-        "anh": "assets/sp/ftth-ho-gia-dinh.webp",
+        "anh": "assets/sp/ftth-ho-gia-dinh-fit.webp",
         "anhNgang": true,
         "ten": "Internet cáp quang FTTH cho hộ gia đình",
         "nhom": [
