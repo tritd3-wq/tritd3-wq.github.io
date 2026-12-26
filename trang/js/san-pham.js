@@ -9073,6 +9073,7 @@ CDS.sanPham = [
     },
     {
         "id": "viettel-home-camera",
+        "anh": "assets/sp/viettel-home-camera.webp",
         "ten": "Home Camera Viettel – Combo Internet Camera và gói lưu trữ Cloud",
         "nhom": [
             "ca-nhan-gia-dinh"
