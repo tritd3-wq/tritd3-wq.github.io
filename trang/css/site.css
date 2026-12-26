@@ -1588,3 +1588,9 @@ body{padding-bottom:0}
   --mach-vua: none !important;
   --mach-nhay: none !important;
 }
+/* Tat hoa tiet nen mach dien */
+#noi-dung .dai:not(.cn)::before,
+#noi-dung .dai:not(.cn)::after {
+    background-image: none !important;
+    animation: none !important;
+}
