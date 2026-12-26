@@ -25,7 +25,7 @@ jobs:
       - name: Ghép hồ sơ AM vào bộ trang
         id: ghep
         run: node cong-cu/ghep-ho-so.mjs
-      -    - name: Thiết lập Python
+      - name: Thiết lập Python
       uses: actions/setup-python@v5
       with:
         python-version: '3.12'
