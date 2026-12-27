@@ -1248,6 +1248,8 @@ body{padding-bottom:0}
 .gt-logo{position:relative;z-index:1;display:block;width:min(84%,380px);margin-top:-40px}
 .gt-logo svg{display:block;width:100%;height:auto}
 .buoc-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.buoc-4 li::before{background:var(--do,#EE0033);color:#fff}
+.buoc-4 li > div > b{color:var(--do,#EE0033)}
 
 
 
