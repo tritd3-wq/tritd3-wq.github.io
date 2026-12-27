@@ -1056,6 +1056,16 @@ body{padding-bottom:0}
 .nh-bt{width:40px;height:40px;border-radius:50%;background:var(--do-nhat);color:var(--do);display:grid;place-items:center}
 .nh-bt svg{width:22px;height:22px}
 .nh b{font-size:12.5px;font-weight:700;line-height:1.2}
+/* Phan hoi khi chon nhom giai phap va truy cap nhanh. */
+.the-nhom:is(:hover,:focus-visible,:active),.nh:is(:hover,:focus-visible,:active){
+  background:var(--do,#EE0033);color:#fff;border-color:var(--do,#EE0033);
+}
+.the-nhom:is(:hover,:focus-visible,:active) :is(b,small,.tn-so),
+.nh:is(:hover,:focus-visible,:active) b{color:#fff}
+.the-nhom:is(:hover,:focus-visible,:active) .icon3d,
+.nh:is(:hover,:focus-visible,:active) .nh-bt{background:#fff;color:var(--do,#EE0033)}
+.the-nhom:is(:hover,:focus-visible,:active) .icon3d{box-shadow:inset 0 -4px 0 rgba(0,0,0,.08),0 5px 12px rgba(0,0,0,.12)}
+
 @media (max-width:1080px){
   .nhanh{display:flex;overflow-x:auto;scrollbar-width:none;gap:8px;margin-inline:-20px;padding:2px 20px;scroll-snap-type:x proximity}
   .nhanh::-webkit-scrollbar{display:none}
