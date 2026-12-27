@@ -931,6 +931,7 @@ body{padding-bottom:0}
 .kh-khau{font-weight:700;color:var(--den);font-size:clamp(17px,1.7vw,21px);margin-top:14px}
 .kh-mo{color:var(--than);font-size:16px;margin-top:6px;max-width:34em}
 .kh-nut{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.kh-nut .nut:is(:hover,:focus-visible,:active){background:var(--do,#EE0033);color:#fff;border-color:var(--do,#EE0033)}
 .kh-anh{margin:0;display:flex;flex-direction:column;align-items:center;align-self:end;min-width:0}
 .kh-khung{position:relative;display:block;line-height:0}
 .kh-khung img{position:relative;z-index:2;display:block;height:min(500px,44vw);width:auto;max-width:none}
