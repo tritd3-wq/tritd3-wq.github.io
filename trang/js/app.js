@@ -795,7 +795,7 @@
                 chip.map(function (c, i) { return '<span class="kh-chip c' + (i + 1) + '" aria-hidden="true">' + bt(c[0]) + "<b>" + c[1] + "</b></span>"; }).join("") + "</span>" +
                 (anTen() ? "" : '<figcaption><b>' + esc(CN.hoTen) + "</b><span>" + esc(CN.chucDanhNgan) + " · " + esc(CN.donVi) + "</span></figcaption>") + "</figure>") + "</div></section>";
         h += khoiGoiTC();
-        h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2>7 nhóm giải pháp</h2><a class="lk" href="' + lk("giai-phap") + '">Xem tất cả ' + bt("mui") + "</a></div>" + luoiNhom() + "</div></section>";
+        h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">7 nhóm giải pháp</h2><a class="lk" href="' + lk("giai-phap") + '">Xem tất cả ' + bt("mui") + "</a></div>" + luoiNhom() + "</div></section>";
         h += '<section class="dai gon sat"><div class="khung"><h2 class="an-chu">Truy cập nhanh</h2><div class="nhanh" role="list">' + (KNS.truyCapNhanh || []).map(function (x) {
             var p = x.sp ? spTheoId(x.sp) : null, r = x.sp ? (p ? "sp-" + x.sp : "") : x.r;
             if (x.sp && !p)
@@ -803,18 +803,18 @@
             var href = x.tim ? lk("san-pham") + (TINH ? "?tim=" + encodeURIComponent(x.tim) : "") : lk(r);
             return '<a role="listitem" class="nh" href="' + href + '"' + (x.tim ? ' data-tim="' + esc(x.tim) + '"' : "") + '><span class="nh-bt">' + bt(x.bt) + "</span><b>" + esc(x.ten) + "</b></a>";
         }).join("") + "</div></div></section>";
-        h += '<section class="dai xam gon"><div class="khung"><div class="dai-dau gon"><h2>Sản phẩm nổi bật</h2><a class="lk" href="' + lk("san-pham") + '">Tất cả ' + bt("mui") + "</a></div>" +
+        h += '<section class="dai xam gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Sản phẩm nổi bật</h2><a class="lk" href="' + lk("san-pham") + '">Tất cả ' + bt("mui") + "</a></div>" +
             (noiBat.length ? luoiSP(noiBat) : oTrong("Danh mục đang được đối chiếu", "Sản phẩm sẽ hiện ở đây sau khi đối chiếu nguồn chính thức.")) + "</div></section>";
-        h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2>Công nghệ mới</h2><a class="lk" href="' + lk("cong-nghe") + '">Xem trạng thái ' + bt("mui") + "</a></div>" +
+        h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Công nghệ mới</h2><a class="lk" href="' + lk("cong-nghe") + '">Xem trạng thái ' + bt("mui") + "</a></div>" +
             '<div class="cn-gon">' + (KNS.congNghe || []).slice(0, 8).map(function (c) { return '<a class="cng" href="' + lk("cong-nghe") + '"><span class="bt">' + bt(c.bt) + "</span><b>" + esc(c.ten.split(" – ")[0]) + "</b>" + ttCN(c) + "</a>"; }).join("") + "</div></div></section>";
         var kv = khoiVideoSP();
         if (kv)
-            h += '<section class="dai xam gon"><div class="khung"><div class="dai-dau gon"><h2>Video sản phẩm</h2><a class="lk" href="' + lk("video") + '">Tất cả ' + bt("mui") + "</a></div>" + kv + "</div></section>";
+            h += '<section class="dai xam gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Video sản phẩm</h2><a class="lk" href="' + lk("video") + '">Tất cả ' + bt("mui") + "</a></div>" + kv + "</div></section>";
         if (duAn.length && !anMuc("du-an"))
             h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2>Dự án tiêu biểu</h2><a class="lk" href="' + lk("du-an") + '">Xem tất cả ' + bt("mui") + '</a></div><div class="luoi-sp">' + duAn.slice(0, 3).map(theND).join("") + "</div></div></section>";
         var bvMoi = dsBaiViet().slice(0, 3);
         if (bvMoi.length)
-            h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2>Bài viết</h2><a class="lk" href="' + lk("bai-viet") + '">Xem tất cả ' + bt("mui") + '</a></div><div class="luoi-bv truot-dt">' + bvMoi.map(theBV).join("") + "</div></div></section>";
+            h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Bài viết</h2><a class="lk" href="' + lk("bai-viet") + '">Xem tất cả ' + bt("mui") + '</a></div><div class="luoi-bv truot-dt">' + bvMoi.map(theBV).join("") + "</div></div></section>";
         if (tin.length)
             h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2>Tin tức – Kiến thức</h2><a class="lk" href="' + lk("tin-tuc") + '">Xem tất cả ' + bt("mui") + '</a></div><div class="luoi-sp">' + tin.slice(0, 3).map(theND).join("") + "</div></div></section>";
         h += '<section class="dai lhc-dai" id="dang-ky-nhanh"><div class="khung"><div class="lhc"><div class="lhc-chu"><span class="nhan">Liên hệ tư vấn</span>' +
@@ -1029,7 +1029,7 @@
         var ds = goiDS();
         if (!ds.length)
             return "";
-        return '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2>Anh chị đang cần việc nào?</h2></div><div class="luoi-goi">' + ds.map(function (g, i) {
+        return '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Anh chị đang cần việc nào?</h2></div><div class="luoi-goi">' + ds.map(function (g, i) {
             return '<a class="the-goi c' + (i + 1) + '" href="' + lk("goi-" + g.id) + '">' + nhanNhapGoi(g) + "<small>" + esc(g.ten) + "</small><b>" + esc(g.tieuDe) + "</b><span>" + esc(g.moTa) + '</span><em>Xem cần làm gì ' + bt("mui") + "</em></a>";
         }).join("") + "</div></div></section>";
     }
