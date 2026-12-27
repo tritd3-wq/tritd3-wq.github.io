@@ -881,16 +881,48 @@
         g += ve.sort(function (a, b) { return a.y - b.y; }).map(function (v) { return v.h; }).join("");
         return g + "</svg>";
     }
+    function bangGiaComboTv360() {
+        var wifi = "01 modem WiFi 6", mesh = "01 modem WiFi 6 + 01 Mesh WiFi";
+        var appTv = "TV360 App (Smart TV)", boxTv = "TV360 Box";
+        var tocDoCao = "500 Mbps – 1 Gbps";
+        var dsT = [
+            ["NETVT01T_GIAITRI", "300 Mbps", wifi, appTv, 220000],
+            ["MESHVT1T_GIAITRI", "300 Mbps", mesh, appTv, 235000],
+            ["MESHVT1T_GIAITRIBOX", "300 Mbps", mesh, boxTv, 260000],
+            ["NETVT2T_GIAITRI", tocDoCao, wifi, appTv, 265000],
+            ["NETVT2T_GIAITRIBOX", tocDoCao, wifi, boxTv, 290000]
+        ];
+        var dsH = [
+            ["NETVT01H_GIAITRI", "300 Mbps", wifi, appTv, 260000],
+            ["MESHVT1H_GIAITRI", "300 Mbps", mesh, appTv, 280000],
+            ["NETVT2H_GIAITRI", tocDoCao, wifi, appTv, 290000],
+            ["MESHVT1H_GIAITRIBOX", "300 Mbps", mesh, boxTv, 305000],
+            ["NETVT2H_GIAITRIBOX", tocDoCao, wifi, boxTv, 315000]
+        ];
+        function bang(ten, ds) {
+            return '<figure class="bvx-bang"><figcaption style="color:var(--do)">' + esc(ten) + '</figcaption><div class="bvx-bang-cuon"><table aria-label="' + esc(ten) + '"><thead><tr><th scope="col">Gói cước</th><th scope="col">Băng thông</th><th scope="col">Thiết bị / TV360</th><th scope="col">Cước/tháng</th></tr></thead><tbody>' +
+                ds.map(function (g) { return '<tr><th scope="row" style="overflow-wrap:anywhere">' + esc(g[0]) + '</th><td data-nhan="Băng thông">' + esc(g[1]) + '</td><td data-nhan="Thiết bị">' + esc(g[2]) + '<br><span style="color:var(--than)">' + esc(g[3]) + '</span></td><td data-nhan="Cước/tháng" style="color:var(--do);font-weight:800;white-space:nowrap">' + giaVN(g[4]) + '</td></tr>'; }).join("") +
+                '</tbody></table></div></figure>';
+        }
+        return '<section id="combo-internet-tv360" aria-labelledby="combo-tv360-tieu-de" style="scroll-margin-top:104px;margin-top:26px;padding-top:20px;border-top:2px solid var(--do)"><h2 id="combo-tv360-tieu-de">Combo Internet – TV360</h2><p style="color:var(--than);margin-bottom:8px">Bảng giá cước Internet cáp quang kết hợp truyền hình TV360. Đơn vị: đồng/tháng.</p>' +
+            bang("32 tỉnh và ngoại thành Hà Nội, TP.HCM (tham khảo cho Đồng Nai)", dsT) +
+            bang("Nội thành Hà Nội và TP.HCM", dsH) +
+            bang("Gói theo địa bàn giới hạn", [["ANTAM1T", "300 Mbps", "Hỗ trợ 10–15 thiết bị", "Chỉ áp dụng tại 10 tỉnh/thành; cần xác nhận địa bàn", 200000]]) +
+            '<p class="ghi-chu xam">Chu kỳ đóng cước: 1, 6 hoặc 13 tháng. Tốc độ tối đa, thiết bị, phí hòa mạng, thuế và ưu đãi cần được xác nhận theo địa chỉ lắp đặt và chính sách Viettel tại thời điểm đăng ký. ANTAM1T không mặc định áp dụng tại Đồng Nai.</p>' +
+            '<div class="nguon"><span>Tham khảo: 28/12/2026 · <a href="https://viettel.vn/vx/internet-truyenhinh/combo" target="_blank" rel="noopener">Combo Internet – TV360 (Viettel)</a> · <a href="https://apigami-dev.viettel.vn/vx/internet-truyenhinh/combo" target="_blank" rel="noopener">Danh sách gói cước trên tên miền Viettel</a></span></div>' +
+            '<div class="hang-nut" style="margin-top:16px"><a class="nut nut-do" href="' + lk("dang-ky") + '" data-dk="lap-dat" data-dt="ca-nhan-gia-dinh">Đăng ký lắp đặt</a><a class="nut nut-vien" href="tel:0966496496">Hotline 0966 496 496</a></div></section>';
+    }
     function khoiCaNhan(sl) {
         var ds = (KNS.caNhan || []).slice(0, sl || 99);
         return '<div class="luoi-cn">' + ds.map(function (c) {
             var sp = (c.sp || []).map(spTheoId).filter(Boolean);
+            var laCombo = c.id === "combo-tv";
             return '<article class="the-cn"><span class="bt">' + bt(c.bt) + "</span><h3>" + esc(c.ten) + "</h3><p>" + esc(c.mo) + "</p>" +
-                '<div class="gia-cn"><small>Giá</small><b>Liên hệ tư vấn</b><span>Đang cập nhật bảng giá đã xác minh</span></div>' +
+                (laCombo ? '<div class="gia-cn"><small>Cước tham khảo từ</small><b>220.000đ/tháng</b><span>32 tỉnh và ngoại thành Hà Nội, TP.HCM</span></div><button type="button" class="nut nut-vien nut-nho" data-cuon="combo-internet-tv360" aria-controls="combo-internet-tv360">Xem bảng giá Combo Internet – TV360</button>' : '<div class="gia-cn"><small>Giá</small><b>Liên hệ tư vấn</b><span>Đang cập nhật bảng giá đã xác minh</span></div>') +
                 (sp.length ? '<p class="cn-sp">' + sp.map(function (p) { return '<a class="lk" href="' + lk("sp-" + p.id) + '">' + esc(tenNgan(p.ten)) + "</a>"; }).join(" · ") + "</p>" : "") +
                 '<div class="hang-nut" style="margin-top:auto"><a class="nut nut-do nut-nho" href="' + lk("dang-ky") + '" data-dk="lap-dat" data-dt="ca-nhan-gia-dinh">Đăng ký lắp đặt</a><a class="nut nut-vien nut-nho" href="' + lk("dang-ky") + '" data-dk="tu-van" data-dt="ca-nhan-gia-dinh">Tư vấn</a></div></article>';
         }).join("") + "</div>" +
-            '<p class="ghi-chu xam" style="margin-top:16px">Gói cước, giá và khuyến mại cho cá nhân thay đổi theo thời điểm. Website chưa có bảng giá gói cá nhân đã đối chiếu nên chưa mở chức năng chọn và so sánh gói; anh chị xem gói chính thức tại <a class="lk" href="' + esc(KNS.caNhanNguon.url) + '" target="_blank" rel="noopener">' + esc(KNS.caNhanNguon.ten) + "</a> hoặc để lại nhu cầu để được tư vấn.</p>";
+            '<p class="ghi-chu xam" style="margin-top:16px">Gói cước, giá và khuyến mại cho cá nhân thay đổi theo thời điểm. Các hạng mục chưa có bảng giá cần được tư vấn thêm; anh chị xem gói chính thức tại <a class="lk" href="' + esc(KNS.caNhanNguon.url) + '" target="_blank" rel="noopener">' + esc(KNS.caNhanNguon.ten) + "</a> hoặc để lại nhu cầu để được tư vấn.</p>" + bangGiaComboTv360();
     }
     function khoiCongNghe(sl) {
         return '<div class="luoi-cnm">' + (KNS.congNghe || []).slice(0, sl || 99).map(function (c) {
