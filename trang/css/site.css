@@ -298,7 +298,7 @@ textarea{min-height:92px;resize:vertical}
 .chon-hang{display:flex;flex-wrap:wrap;gap:8px}
 .chon-hang label{font-weight:500;font-size:14px;padding:9px 14px;border-radius:999px;border:1.5px solid var(--ke);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
 .chon-hang input{position:absolute;opacity:0;pointer-events:none}
-.chon-hang label:has(input:checked){background:var(--den);border-color:var(--den);color:#fff}
+.chon-hang label:has(input:checked){background:var(--do,#EE0033);border-color:var(--do,#EE0033);color:#fff}
 .chon-hang label:has(input:focus-visible){outline:3px solid var(--do);outline-offset:2px}
 .da-chon{display:flex;flex-wrap:wrap;gap:6px}
 .da-chon button{font-size:13px;font-weight:700;background:var(--do-nhat);color:var(--do);border:0;border-radius:999px;padding:6px 10px;cursor:pointer}
