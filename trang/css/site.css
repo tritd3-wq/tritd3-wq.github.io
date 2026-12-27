@@ -1621,7 +1621,10 @@ body{padding-bottom:0}
   [src$="/viettel-idc-colocation.webp"]
 ){object-fit:cover;object-position:center;transform:none;background:#fff}
 #ds-sp .ts-anh .sp-anh:not(.tron) img[src$="/tendoo.webp"]{object-position:center top}
-#ds-sp .ts-anh .sp-anh:not(.tron) img:is([src$="/sinvoice.webp"],[src$="/vmark.webp"],[src$="/viettel-idc-colocation.webp"]){object-position:right center}
+#ds-sp .ts-anh .sp-anh:not(.tron) img[src$="/viettel-idc-colocation.webp"]{object-position:right center}
+#ds-sp .ts-anh .sp-anh:not(.tron) img[src$="/sinvoice.webp"]{object-position:75% center}
+#ds-sp .ts-anh .sp-anh:not(.tron) img[src$="/vmark.webp"]{object-position:90% center}
+#ds-sp .ts-anh .sp-anh:not(.tron) img[src$="/vtracking.webp"]{object-position:36% center}
 #ds-sp .ts-anh .sp-anh:not(.tron) img[src$="/vbhxh.webp"]{object-position:36% center}
 
 /* Loai bo hoa tiet nen mach dien */
