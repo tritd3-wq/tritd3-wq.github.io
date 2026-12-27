@@ -732,7 +732,7 @@ html{scroll-padding-top:132px}
 .hotline{display:flex;align-items:center;gap:8px;text-decoration:none;flex:none}
 .hotline svg{width:22px;height:22px;color:var(--do)}
 .hotline small{display:block;font-size:11.5px;color:var(--than);line-height:1.1}
-.hotline b{font-size:15.5px;line-height:1.25}
+.hotline b{font-size:15.5px;line-height:1.25;color:var(--do,#EE0033)}
 .nut-tammi-dau,.nut-dk-dau{flex:none}
 .dau-tren .nut-menu{margin-left:6px}
 .dau-duoi{border-top:1px solid var(--ke)}
