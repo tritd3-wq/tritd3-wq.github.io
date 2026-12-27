@@ -648,9 +648,10 @@
         return TT_DAU;
     }
     function dauTrang(nhan, tieuDe, moTa, duongDan) {
+        var tieuDeDo = ["Bài viết chia sẻ", "Công nghệ mới", "Giải pháp chuyển đổi số", "Sản phẩm – Dịch vụ", "Video hướng dẫn", "Giới thiệu", "Liên hệ"].indexOf(tieuDe) >= 0;
         return '<section class="trang-dau">' + trangTriDau() + '<div class="khung">' +
             '<div class="duong-dan"><a href="' + lk("trang-chu") + '">Trang chủ</a>' + (duongDan || []).map(function (d) { return "<span>/</span>" + (d[0] ? '<a href="' + lk(d[0]) + '">' + esc(d[1]) + "</a>" : "<span>" + esc(d[1]) + "</span>"); }).join("") + "</div>" +
-            "<h1>" + esc(tieuDe) + "</h1>" + (moTa ? "<p>" + esc(moTa) + "</p>" : "") + "</div></section>";
+            (tieuDeDo ? '<h1 style="color:var(--do,#EE0033)">' : "<h1>") + esc(tieuDe) + "</h1>" + (moTa ? "<p>" + esc(moTa) + "</p>" : "") + "</div></section>";
     }
     function coVid(p) { return !!(ytId(p.video) || p.videoTep); }
     function anhSP(p, lon) {
@@ -1316,7 +1317,7 @@
         if (loai === "video") {
             var kv = khoiVideoSP();
             if (kv)
-                h += '<h2 style="font-size:clamp(22px,2.6vw,28px);font-weight:900;margin-bottom:16px">Video giới thiệu sản phẩm</h2>' + kv + '<h2 style="font-size:clamp(22px,2.6vw,28px);font-weight:900;margin:40px 0 16px">Video hướng dẫn</h2>';
+                h += '<h2 style="font-size:clamp(22px,2.6vw,28px);font-weight:900;margin-bottom:16px;color:var(--do,#EE0033)">Video giới thiệu sản phẩm</h2>' + kv + '<h2 style="font-size:clamp(22px,2.6vw,28px);font-weight:900;margin:40px 0 16px;color:var(--do,#EE0033)">Video hướng dẫn</h2>';
         }
         if (loai === "du-an" && ds.length) {
             h += '<div class="chip-hang" style="margin-bottom:20px" role="group" aria-label="Lọc theo loại dự án"><button class="chip" data-da="tat-ca" aria-pressed="' + (locDA === "tat-ca") + '">Tất cả</button>' +
