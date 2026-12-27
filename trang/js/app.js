@@ -901,7 +901,7 @@
         ];
         function bang(ten, ds) {
             return '<figure class="bvx-bang"><figcaption style="color:var(--do)">' + esc(ten) + '</figcaption><div class="bvx-bang-cuon"><table aria-label="' + esc(ten) + '"><thead><tr><th scope="col">Gói cước</th><th scope="col">Băng thông</th><th scope="col">Thiết bị / TV360</th><th scope="col">Cước/tháng</th></tr></thead><tbody>' +
-                ds.map(function (g) { return '<tr><th scope="row" style="overflow-wrap:anywhere">' + esc(g[0]) + '</th><td data-nhan="Băng thông">' + esc(g[1]) + '</td><td data-nhan="Thiết bị">' + esc(g[2]) + '<br><span style="color:var(--than)">' + esc(g[3]) + '</span></td><td data-nhan="Cước/tháng" style="color:var(--do);font-weight:800;white-space:nowrap">' + giaVN(g[4]) + '</td></tr>'; }).join("") +
+                ds.map(function (g) { return '<tr><th scope="row" style="overflow-wrap:normal">' + esc(g[0]).replace(/_/g,"_<wbr>") + '</th><td data-nhan="Băng thông">' + esc(g[1]) + '</td><td data-nhan="Thiết bị">' + esc(g[2]) + '<br><span style="color:var(--than)">' + esc(g[3]) + '</span></td><td data-nhan="Cước/tháng" style="color:var(--do);font-weight:800;white-space:nowrap">' + giaVN(g[4]) + '</td></tr>'; }).join("") +
                 '</tbody></table></div></figure>';
         }
         return '<section id="combo-internet-tv360" aria-labelledby="combo-tv360-tieu-de" style="scroll-margin-top:104px;margin-top:26px;padding-top:20px;border-top:2px solid var(--do)"><h2 id="combo-tv360-tieu-de">Combo Internet – TV360</h2><p style="color:var(--than);margin-bottom:8px">Bảng giá cước Internet cáp quang kết hợp truyền hình TV360. Đơn vị: đồng/tháng.</p>' +
@@ -918,7 +918,7 @@
             var sp = (c.sp || []).map(spTheoId).filter(Boolean);
             var laCombo = c.id === "combo-tv";
             return '<article class="the-cn"><span class="bt">' + bt(c.bt) + "</span><h3>" + esc(c.ten) + "</h3><p>" + esc(c.mo) + "</p>" +
-                (laCombo ? '<div class="gia-cn"><small>Cước tham khảo từ</small><b>220.000đ/tháng</b><span>32 tỉnh và ngoại thành Hà Nội, TP.HCM</span></div><button type="button" class="nut nut-vien nut-nho" data-cuon="combo-internet-tv360" aria-controls="combo-internet-tv360">Xem bảng giá Combo Internet – TV360</button>' : '<div class="gia-cn"><small>Giá</small><b>Liên hệ tư vấn</b><span>Đang cập nhật bảng giá đã xác minh</span></div>') +
+                (laCombo ? '<div class="gia-cn"><small>Cước tham khảo từ</small><b>220.000đ/tháng</b><span>32 tỉnh và ngoại thành Hà Nội, TP.HCM</span></div><button type="button" class="nut nut-vien nut-nho" data-cuon="combo-internet-tv360" aria-controls="combo-internet-tv360" aria-label="Xem bảng giá Combo Internet – TV360">Xem bảng giá</button>' : '<div class="gia-cn"><small>Giá</small><b>Liên hệ tư vấn</b><span>Đang cập nhật bảng giá đã xác minh</span></div>') +
                 (sp.length ? '<p class="cn-sp">' + sp.map(function (p) { return '<a class="lk" href="' + lk("sp-" + p.id) + '">' + esc(tenNgan(p.ten)) + "</a>"; }).join(" · ") + "</p>" : "") +
                 '<div class="hang-nut" style="margin-top:auto"><a class="nut nut-do nut-nho" href="' + lk("dang-ky") + '" data-dk="lap-dat" data-dt="ca-nhan-gia-dinh">Đăng ký lắp đặt</a><a class="nut nut-vien nut-nho" href="' + lk("dang-ky") + '" data-dk="tu-van" data-dt="ca-nhan-gia-dinh">Tư vấn</a></div></article>';
         }).join("") + "</div>" +
