@@ -900,7 +900,7 @@
             ["NETVT2H_GIAITRIBOX", tocDoCao, wifi, boxTv, 315000]
         ];
         function bang(ten, ds) {
-            return '<figure class="bvx-bang"><figcaption style="color:var(--do)">' + esc(ten) + '</figcaption><div class="bvx-bang-cuon"><table aria-label="' + esc(ten) + '"><thead><tr><th scope="col">Gói cước</th><th scope="col">Băng thông</th><th scope="col">Thiết bị / TV360</th><th scope="col">Cước/tháng</th></tr></thead><tbody>' +
+            return '<figure class="bvx-bang"><figcaption style="color:var(--do)">' + esc(ten) + '</figcaption><div class="bvx-bang-cuon"><table aria-label="' + esc(ten) + '"><thead><tr><th scope="col" style="background-color:var(--do,#EE0033);color:#fff">Gói cước</th><th scope="col" style="background-color:var(--do,#EE0033);color:#fff">Băng thông</th><th scope="col" style="background-color:var(--do,#EE0033);color:#fff">Thiết bị / TV360</th><th scope="col" style="background-color:var(--do,#EE0033);color:#fff">Cước/tháng</th></tr></thead><tbody>' +
                 ds.map(function (g) { return '<tr><th scope="row" style="overflow-wrap:normal">' + esc(g[0]).replace(/_/g,"_<wbr>") + '</th><td data-nhan="Băng thông">' + esc(g[1]) + '</td><td data-nhan="Thiết bị">' + esc(g[2]) + '<br><span style="color:var(--than)">' + esc(g[3]) + '</span></td><td data-nhan="Cước/tháng" style="color:var(--do);font-weight:800;white-space:nowrap">' + giaVN(g[4]) + '</td></tr>'; }).join("") +
                 '</tbody></table></div></figure>';
         }
