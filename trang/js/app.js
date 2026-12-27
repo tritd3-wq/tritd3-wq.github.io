@@ -1029,8 +1029,8 @@
         var ds = goiDS();
         if (!ds.length)
             return "";
-        return '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Anh chị đang cần việc nào?</h2></div><div class="luoi-goi">' + ds.map(function (g, i) {
-            return '<a class="the-goi c' + (i + 1) + '" href="' + lk("goi-" + g.id) + '">' + nhanNhapGoi(g) + "<small>" + esc(g.ten) + "</small><b>" + esc(g.tieuDe) + "</b><span>" + esc(g.moTa) + '</span><em>Xem cần làm gì ' + bt("mui") + "</em></a>";
+        return '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Anh chị đang cần giải quyết công việc nào?</h2></div><div class="luoi-goi">' + ds.map(function (g, i) {
+            return '<a class="the-goi c' + (i + 1) + '" href="' + lk("goi-" + g.id) + '">' + nhanNhapGoi(g) + "<small>" + esc(g.ten) + "</small><b>" + esc(g.tieuDe) + "</b><span>" + esc(g.moTa) + '</span><em>Xem việc cần làm ' + bt("mui") + "</em></a>";
         }).join("") + "</div></div></section>";
     }
     function goiCT(id) {
