@@ -8633,7 +8633,7 @@ CDS.sanPham = [
     },
     {
         "id": "mang-5g-viettel",
-        "ten": "Mạng di động 5G Viettel",
+        "ten": "Các gói cước 5G Viettel",
         "anh": "assets/sp/mang-5g-viettel-4x3.webp",
         "anhNgang": true,
         "nhom": [
