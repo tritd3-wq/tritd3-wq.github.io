@@ -13,10 +13,10 @@ window.CDS = window.CDS || {};
         tuyenBo: ""
     };
     KNS.truyCapNhanh = [
-        { ten: "Di động, 5G", bt: "tin-hieu", r: "gp-ca-nhan-gia-dinh" },
-        { ten: "Internet, WiFi", bt: "wifi", tim: "internet" },
-        { ten: "Camera", bt: "camera", tim: "camera" },
-        { ten: "TV360", bt: "phat", r: "gp-ca-nhan-gia-dinh" },
+        { ten: "Di động, 5G", bt: "tin-hieu", r: "gp-ca-nhan-gia-dinh", chon: "di-dong" },
+        { ten: "Internet, WiFi", bt: "wifi", r: "san-pham", chon: "internet" },
+        { ten: "Camera", bt: "camera", r: "san-pham", chon: "camera" },
+        { ten: "TV360", bt: "phat", r: "gp-ca-nhan-gia-dinh", chon: "combo-tv" },
         { ten: "Tendoo", bt: "cua-hang", sp: "tendoo" },
         { ten: "Hóa đơn điện tử", bt: "hoa-don", sp: "sinvoice" },
         { ten: "Chữ ký số", bt: "but", sp: "viettel-ca" },

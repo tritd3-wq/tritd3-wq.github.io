@@ -469,7 +469,16 @@
             var m = $('meta[name="cds-tuyen"]');
             return (m && m.content) || "trang-chu";
         }
-        return (location.hash || "").replace(/^#/, "") || "trang-chu";
+        return (location.hash || "").replace(/^#/, "").split("?")[0] || "trang-chu";
+    }
+    function thamSoTruyCap() {
+        return new URLSearchParams(TINH ? location.search : ((location.hash || "").split("?")[1] || "")).get("truy-cap") || "";
+    }
+    function spTruyCap() {
+        var chon = thamSoTruyCap();
+        if (chon === "internet") return ["ftth-doanh-nghiep", "internet-xgspon-wifi7"];
+        if (chon === "camera") return ["viettel-home-camera"];
+        return null;
     }
     function anMuc(r) { return (C.anMuc || []).indexOf(r) >= 0; }
     var MENU = [["trang-chu", "Trang chủ"], ["san-pham", "Sản phẩm"], ["giai-phap", "Giải pháp"], ["cong-nghe", "Công nghệ"], ["bai-viet", "Bài viết"], ["video", "Video"], ["du-an", "Dự án"], ["gioi-thieu", "Giới thiệu"], ["lien-he", "Liên hệ"]].filter(function (m) { return !anMuc(m[0]); });
@@ -800,7 +809,7 @@
             var p = x.sp ? spTheoId(x.sp) : null, r = x.sp ? (p ? "sp-" + x.sp : "") : x.r;
             if (x.sp && !p)
                 return "";
-            var href = x.tim ? lk("san-pham") + (TINH ? "?tim=" + encodeURIComponent(x.tim) : "") : lk(r);
+            var href = x.chon ? lk(r) + "?truy-cap=" + encodeURIComponent(x.chon) : x.tim ? lk("san-pham") + (TINH ? "?tim=" + encodeURIComponent(x.tim) : "") : lk(r);
             return '<a role="listitem" class="nh" href="' + href + '"' + (x.tim ? ' data-tim="' + esc(x.tim) + '"' : "") + '><span class="nh-bt">' + bt(x.bt) + "</span><b>" + esc(x.ten) + "</b></a>";
         }).join("") + "</div></div></section>";
         h += '<section class="dai xam gon" id="sp-noi-bat"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Sản phẩm nổi bật</h2><a class="lk" href="' + lk("san-pham") + '">Tất cả ' + bt("mui") + "</a></div>" +
@@ -912,8 +921,8 @@
             '<div class="nguon"><span>Tham khảo: 28/12/2026 · <a href="https://viettel.vn/vx/internet-truyenhinh/combo" target="_blank" rel="noopener">Combo Internet – TV360 (Viettel)</a> · <a href="https://apigami-dev.viettel.vn/vx/internet-truyenhinh/combo" target="_blank" rel="noopener">Danh sách gói cước trên tên miền Viettel</a></span></div>' +
             '<div class="hang-nut" style="margin-top:16px"><a class="nut nut-do" href="' + lk("dang-ky") + '" data-dk="lap-dat" data-dt="ca-nhan-gia-dinh">Đăng ký lắp đặt</a><a class="nut nut-vien" href="tel:0966496496">Hotline 0966 496 496</a></div></section>';
     }
-    function khoiCaNhan(sl) {
-        var ds = (KNS.caNhan || []).slice(0, sl || 99);
+    function khoiCaNhan(sl, chon) {
+        var ds = (KNS.caNhan || []).filter(function (c) { return !chon || c.id === chon; }).slice(0, sl || 99);
         return '<div class="luoi-cn">' + ds.map(function (c) {
             var sp = (c.sp || []).map(spTheoId).filter(Boolean);
             var laCombo = c.id === "combo-tv";
@@ -922,7 +931,7 @@
                 (sp.length ? '<p class="cn-sp">' + sp.map(function (p) { return '<a class="lk" href="' + lk("sp-" + p.id) + '">' + esc(tenNgan(p.ten)) + "</a>"; }).join(" · ") + "</p>" : "") +
                 '<div class="hang-nut" style="margin-top:auto"><a class="nut nut-do nut-nho" href="' + lk("dang-ky") + '" data-dk="lap-dat" data-dt="ca-nhan-gia-dinh">Đăng ký lắp đặt</a><a class="nut nut-vien nut-nho" href="' + lk("dang-ky") + '" data-dk="tu-van" data-dt="ca-nhan-gia-dinh">Tư vấn</a></div></article>';
         }).join("") + "</div>" +
-            '<p class="ghi-chu xam" style="margin-top:16px">Gói cước, giá và khuyến mại cho cá nhân thay đổi theo thời điểm. Các hạng mục chưa có bảng giá cần được tư vấn thêm; anh chị xem gói chính thức tại <a class="lk" href="' + esc(KNS.caNhanNguon.url) + '" target="_blank" rel="noopener">' + esc(KNS.caNhanNguon.ten) + "</a> hoặc để lại nhu cầu để được tư vấn.</p>" + bangGiaComboTv360();
+            '<p class="ghi-chu xam" style="margin-top:16px">Gói cước, giá và khuyến mại cho cá nhân thay đổi theo thời điểm. Các hạng mục chưa có bảng giá cần được tư vấn thêm; anh chị xem gói chính thức tại <a class="lk" href="' + esc(KNS.caNhanNguon.url) + '" target="_blank" rel="noopener">' + esc(KNS.caNhanNguon.ten) + "</a> hoặc để lại nhu cầu để được tư vấn.</p>" + (!chon || chon === "combo-tv" ? bangGiaComboTv360() : "");
     }
     function khoiCongNghe(sl) {
         return '<div class="luoi-cnm">' + (KNS.congNghe || []).slice(0, sl || 99).map(function (c) {
@@ -998,6 +1007,10 @@
             return khongThay();
         var sp = spCuaNhom(id);
         var h = dauTrang("", n.ten, n.tom, [["giai-phap", "Giải pháp"], ["", n.ten]]);
+        var chon = id === "ca-nhan-gia-dinh" ? thamSoTruyCap() : "";
+        if (chon === "di-dong" || chon === "combo-tv") {
+            return h + '<section class="dai"><div class="khung"><div class="khoi"><div class="dai-dau gon"><h2>Dịch vụ cho cá nhân, hộ gia đình</h2><a class="lk" href="' + lk("gp-ca-nhan-gia-dinh") + '">Xem tất cả dịch vụ ' + bt("mui") + '</a></div>' + khoiCaNhan(null, chon) + "</div></div></section>";
+        }
         h += '<section class="dai"><div class="khung hai-cot"><div>' +
             '<div class="khoi"><h2>Bài toán thường gặp</h2><p style="color:var(--than)">' + esc(n.baiToan) + "</p></div>" +
             '<div class="khoi"><h2>Hạng mục giải pháp</h2><ul class="ds hai">' + n.hangMuc.map(function (hm) {
@@ -1067,6 +1080,9 @@
     catch (e) { }
     function sanPhamDS() {
         var h = dauTrang("", "Sản phẩm – Dịch vụ", "Danh mục sản phẩm Viettel cho doanh nghiệp, phường xã, hộ kinh doanh và các tổ chức. Mỗi trang ghi rõ nguồn chính thức và ngày kiểm tra gần nhất. " + (coDatMua() ? "Sản phẩm có bảng giá đặt mua được ngay: chọn gói rồi gửi đơn." : "Sản phẩm có bảng giá: chọn gói rồi bấm Đăng ký gói này, tôi liên hệ tư vấn và hướng dẫn đăng ký theo quy định của Viettel."), [["", "Sản phẩm"]]);
+        if (spTruyCap()) {
+            return h + '<section class="dai"><div class="khung"><div class="dai-dau gon"><h2>' + (thamSoTruyCap() === "internet" ? "Internet, WiFi" : "Camera") + '</h2><a class="lk" href="' + lk("san-pham") + '">Xem tất cả sản phẩm ' + bt("mui") + '</a></div><div id="ds-sp"></div></div></section>';
+        }
         h += '<section class="dai"><div class="khung"><div class="bo-loc"><div class="o-tim">' + bt("tim") + '<label class="an-chu" for="tim-sp">Tìm sản phẩm</label><input id="tim-sp" type="text" placeholder="Tìm theo tên, nhu cầu: hóa đơn, camera, hợp đồng…" value="' + esc(locSP.tu) + '" autocomplete="off"></div>' +
             '<div class="loc-hang"><span class="loc-nhan">Ngành, đối tượng</span><div class="chip-hang" role="group" aria-label="Lọc theo ngành, đối tượng khách hàng"><button class="chip" data-nhom="tat-ca" aria-pressed="' + (locSP.nhom === "tat-ca") + '">Tất cả</button>' +
             NHOM.map(function (n) { return '<button class="chip" data-nhom="' + n.id + '" aria-pressed="' + (locSP.nhom === n.id) + '">' + esc(n.ten.replace("Chuyển đổi số ", "").replace(/^./, function (c) { return c.toUpperCase(); })) + "</button>"; }).join("") + "</div></div>" +
@@ -1079,7 +1095,8 @@
         if (!o)
             return;
         var k = khongDau(locSP.tu.trim());
-        var ds = spHien().filter(function (p) {
+        var chiDinh = spTruyCap();
+        var ds = chiDinh ? chiDinh.map(spTheoId).filter(Boolean) : spHien().filter(function (p) {
             if (locSP.nhom !== "tat-ca" && (p.nhom || []).indexOf(locSP.nhom) < 0)
                 return false;
             if (locSP.nhuCau && ((CDS.nhuCau || []).filter(function (n) { return n.id === locSP.nhuCau; })[0] || { sp: [] }).sp.indexOf(p.id) < 0)
