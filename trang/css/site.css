@@ -1497,7 +1497,7 @@ body{padding-bottom:0}
 .luoi-goi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .the-goi{position:relative;display:flex;flex-direction:column;gap:8px;padding:18px 18px 16px;border:1px solid var(--ke);border-top:4px solid var(--do,#EE0033);border-radius:14px;background:#fff;color:inherit;text-decoration:none;min-width:0}
 .the-goi:hover{box-shadow:0 6px 18px rgba(0,0,0,.08)}
-.the-goi small{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--than)}
+.the-goi small{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--do,#EE0033)}
 .the-goi b{font-size:17px;line-height:1.35;font-weight:800}
 .the-goi span{font-size:14.5px;color:var(--than);line-height:1.5}
 .the-goi em{font-style:normal;font-weight:700;color:var(--do,#EE0033);display:inline-flex;align-items:center;gap:6px;margin-top:auto;font-size:14.5px}
