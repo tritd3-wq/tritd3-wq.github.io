@@ -1079,6 +1079,20 @@ body{padding-bottom:0}
 .ts-anh{display:block;text-decoration:none;color:inherit}
 .ts-anh .sp-anh{margin:0;aspect-ratio:4/3;border-radius:0}
 .ts-anh .sp-anh.tron b{font-size:14px}
+/* Trang chu, san pham noi bat: anh kin o 4:3, giu nguyen ti le anh. */
+#sp-noi-bat .ts-anh .sp-anh{width:100%;aspect-ratio:4/3;overflow:hidden;box-sizing:border-box;position:relative}
+#sp-noi-bat .ts-anh .sp-anh:not(.tron){background:#fff;display:block;padding:0;border-bottom:0}
+#sp-noi-bat .ts-anh .sp-anh:not(.tron) .sp-nen,
+#sp-noi-bat .ts-anh .sp-anh:not(.tron)::after{display:none}
+#sp-noi-bat .ts-anh .sp-anh:not(.tron) img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;padding:0;margin:0;transform:none;box-sizing:border-box}
+#sp-noi-bat .ts-anh .sp-anh .co-video{z-index:2}
+#sp-noi-bat .ts-anh .sp-anh img[src$="/sinvoice.webp"]{object-position:75% center}
+#sp-noi-bat .ts-anh .sp-anh img[src$="/tendoo.webp"]{object-position:center top}
+#sp-noi-bat .ts-anh .sp-anh img[src$="/vbhxh.webp"]{object-position:36% center}
+@media(max-width:560px){
+  #sp-noi-bat .ts-anh .sp-anh .co-video{left:6px;bottom:6px;padding:4px 6px;font-size:10px}
+}
+
 .ts-than{display:flex;flex-direction:column;gap:8px;padding:12px 14px 14px;flex:1;min-width:0}
 .ts-than h3{font-size:15.5px;font-weight:800;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
 .ts-than h3 a{text-decoration:none;color:var(--den)}

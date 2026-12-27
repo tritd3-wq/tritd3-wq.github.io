@@ -803,7 +803,7 @@
             var href = x.tim ? lk("san-pham") + (TINH ? "?tim=" + encodeURIComponent(x.tim) : "") : lk(r);
             return '<a role="listitem" class="nh" href="' + href + '"' + (x.tim ? ' data-tim="' + esc(x.tim) + '"' : "") + '><span class="nh-bt">' + bt(x.bt) + "</span><b>" + esc(x.ten) + "</b></a>";
         }).join("") + "</div></div></section>";
-        h += '<section class="dai xam gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Sản phẩm nổi bật</h2><a class="lk" href="' + lk("san-pham") + '">Tất cả ' + bt("mui") + "</a></div>" +
+        h += '<section class="dai xam gon" id="sp-noi-bat"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Sản phẩm nổi bật</h2><a class="lk" href="' + lk("san-pham") + '">Tất cả ' + bt("mui") + "</a></div>" +
             (noiBat.length ? luoiSP(noiBat) : oTrong("Danh mục đang được đối chiếu", "Sản phẩm sẽ hiện ở đây sau khi đối chiếu nguồn chính thức.")) + "</div></section>";
         h += '<section class="dai gon"><div class="khung"><div class="dai-dau gon"><h2 style="color:var(--do,#EE0033)">Công nghệ mới</h2><a class="lk" href="' + lk("cong-nghe") + '">Xem trạng thái ' + bt("mui") + "</a></div>" +
             '<div class="cn-gon">' + (KNS.congNghe || []).slice(0, 8).map(function (c) { return '<a class="cng" href="' + lk("cong-nghe") + '"><span class="bt">' + bt(c.bt) + "</span><b>" + esc(c.ten.split(" – ")[0]) + "</b>" + ttCN(c) + "</a>"; }).join("") + "</div></div></section>";
